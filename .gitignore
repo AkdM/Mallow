@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Flet build output
+build/
+dist/
+storage/
+
+# OS / editor
+.DS_Store
